@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "sessions": {
+    "019ebb4b-6dd3-7690-b536-26dd4de898fa": {
+      "session_id": "019ebb4b-6dd3-7690-b536-26dd4de898fa",
+      "leader_thread_id": "019ebb4b-6dd3-7690-b536-26dd4de898fa",
+      "updated_at": "2026-06-12T10:08:03.845Z",
+      "threads": {
+        "019ebb4b-6dd3-7690-b536-26dd4de898fa": {
+          "thread_id": "019ebb4b-6dd3-7690-b536-26dd4de898fa",
+          "kind": "leader",
+          "first_seen_at": "2026-06-12T10:08:03.845Z",
+          "last_seen_at": "2026-06-12T10:08:03.845Z",
+          "last_turn_id": "019ebb4c-38ee-7983-a145-e3de45399aaa",
+          "turn_count": 1
+        }
+      }
+    }
+  }
+}

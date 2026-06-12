@@ -1,0 +1,27 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Local runtime output
+*.log
+*.pid
+actions.jsonl
+OpenBBUserData/
+.openbb_platform/
+
+# Credentials and local config
+.env
+*.key
+*.pem
+credentials.json
+token.json
+
+# Generated artifacts
+dist/
+build/
+*.egg-info/
+.omx/

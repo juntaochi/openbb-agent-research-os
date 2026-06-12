@@ -1,0 +1,22 @@
+[
+  {
+    "proposal_id": "prop_demo_001",
+    "symbol": "DEMO1",
+    "action_type": "add_evidence",
+    "recommended_change": "Add confirmed pilot qualification evidence to DEMO1.",
+    "evidence": "Synthetic company announcement says DEMO1 entered a qualified pilot.",
+    "risk": "Pilot may not convert into production revenue.",
+    "why_now": "The workflow needs a pending proposal to demonstrate human-gated state mutation.",
+    "dry_run_payload": {
+      "symbol": "DEMO1",
+      "level": "confirmed",
+      "source_type": "company-release",
+      "claim": "DEMO1 announced a qualified pilot with a large AI infrastructure customer."
+    },
+    "approval_status": "pending",
+    "created_at": "2026-01-16T09:00:00Z",
+    "decided_at": "",
+    "decision_note": "",
+    "execution_receipt": {}
+  }
+]

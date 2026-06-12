@@ -1,0 +1,18 @@
+[
+  {
+    "symbol": "DEMO1",
+    "date": "2026-04-30",
+    "type": "earnings",
+    "description": "Check whether pilot activity converts into named customer revenue.",
+    "proof_point": "Revenue contribution, customer disclosure, or explicit production ramp language.",
+    "status": "monitor"
+  },
+  {
+    "symbol": "DEMO2",
+    "date": "2026-05-15",
+    "type": "backlog update",
+    "description": "Watch for data-center backlog growth and margin stability.",
+    "proof_point": "Order growth tied to data-center customers without margin deterioration.",
+    "status": "monitor"
+  }
+]

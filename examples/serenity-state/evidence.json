@@ -1,0 +1,22 @@
+[
+  {
+    "symbol": "DEMO1",
+    "level": "confirmed",
+    "source_type": "company-release",
+    "source": "Demo company announcement",
+    "date": "2026-01-15",
+    "claim": "DEMO1 announced a qualified pilot with a large AI infrastructure customer.",
+    "url": "https://example.com/demo1-pilot",
+    "notes": "Synthetic evidence item for demonstrating source tracking."
+  },
+  {
+    "symbol": "DEMO2",
+    "level": "inferred",
+    "source_type": "earnings-call",
+    "source": "Demo earnings transcript",
+    "date": "2026-02-20",
+    "claim": "Management described rising data-center demand but did not quantify AI-specific revenue.",
+    "url": "https://example.com/demo2-transcript",
+    "notes": "Synthetic evidence item showing an inferred claim."
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "id": "demo-interconnect",
+    "name": "AI cluster interconnect constraint",
+    "category": "Data-center infrastructure",
+    "description": "Synthetic example of a supply-chain bottleneck used to demonstrate the research workflow.",
+    "architecture_phase": "Scale-out networking",
+    "bottleneck_within_bottleneck": "Qualification, manufacturing scale, and customer concentration remain the key checks.",
+    "mega_cap_demand_paths": [
+      "AI capex -> cluster scale-out -> high-speed interconnect demand"
+    ],
+    "watch_terms": [
+      "qualification",
+      "capacity",
+      "gross margin",
+      "customer concentration"
+    ]
+  }
+]

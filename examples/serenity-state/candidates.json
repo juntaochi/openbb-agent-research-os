@@ -1,0 +1,30 @@
+[
+  {
+    "symbol": "DEMO1",
+    "company_name": "Demo Interconnect Systems",
+    "exchange": "NASDAQ",
+    "bottleneck_ids": [
+      "demo-interconnect"
+    ],
+    "role": "Synthetic supplier for AI cluster interconnect components",
+    "mega_cap_demand_path": "AI capex -> data-center interconnect demand -> DEMO1 revenue if qualification and scale are proven",
+    "thesis": "DEMO1 demonstrates how the system tracks a supplier thesis from early evidence to confirmed revenue conversion.",
+    "status_override": "Watchlist candidate",
+    "invalidation": "Customer qualification fails, revenue conversion does not appear, or margins compress during scale-up.",
+    "notes": "Synthetic demo company. Not a real security."
+  },
+  {
+    "symbol": "DEMO2",
+    "company_name": "Demo Power Infrastructure",
+    "exchange": "NYSE",
+    "bottleneck_ids": [
+      "demo-interconnect"
+    ],
+    "role": "Synthetic infrastructure supplier used for scorecard comparison",
+    "mega_cap_demand_path": "AI data-center buildout -> power and cooling upgrades -> DEMO2 orders",
+    "thesis": "DEMO2 demonstrates a lower-beta infrastructure thesis with slower but more visible demand signals.",
+    "status_override": "Wait for confirmation",
+    "invalidation": "Backlog weakens, order growth slows, or the AI data-center linkage remains unproven.",
+    "notes": "Synthetic demo company. Not a real security."
+  }
+]
